@@ -1,0 +1,21 @@
+:root {
+  --bg-main: #0a1020;
+  --bg-sidebar: #0d1530;
+  --primary: #3b82f6;
+  --primary-dark: #1e3a8a;
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --border: #1e2a4a;
+  --success: #22c55e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-main);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}
