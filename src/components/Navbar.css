@@ -1,0 +1,56 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    padding: 0 32px;
+    border-bottom: 1px solid var(--border);
+           margin-left: 260px;
+    .search{
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        width: 600px;
+        padding: 10px 16px;
+        border: 1px solid var(--border);
+        background: var(--bg-sidebar);
+        border-radius: 999px;
+ 
+        input{
+          flex: 1;
+          background-color: transparent;
+          border: none;
+          outline: none;
+          font-size: 15px;
+          color: var(--text);  
+        }
+    }
+    .navbar-actions{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        .notification{
+            background: transparent;
+            color: var(--text);
+            border: none;
+            cursor: pointer;
+            position: relative;
+            .dot{
+                position: absolute;
+                right: 0;
+                top: 0;
+                height: 8px;
+                width: 8px;
+                background:#ef4444 ;
+                border-radius: 50%;
+            }
+        }
+
+        .user{
+            color: var(--text);
+            cursor: pointer;
+            gap: 8px;
+            
+        }
+    }
+}
