@@ -5,7 +5,6 @@
     height: 80px;
     padding: 0 32px;
     border-bottom: 1px solid var(--border);
-           margin-left: 260px;
     .search{
         display: flex;
         align-items: center;
