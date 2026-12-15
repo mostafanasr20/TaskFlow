@@ -8,6 +8,8 @@ import {
   CheckSquare,
 } from "lucide-react";
 
+import { NavLink } from "react-router-dom";
+
 import "./Sidebar.css";
 
 const navItems = [
@@ -35,12 +37,15 @@ export default function Sidebar() {
           {navItems.map((item) => {
             const Icon = item.icon;
             return (
-              <li
-                key={item.path}
-                className={item.label === "Dashboard" ? "active" : ""}
-              >
-                <Icon size={22} />
-                <span>{item.label}</span>
+              <li key={item.path}>
+                <NavLink
+                  to={item.path}
+                  end={item.path === "/"}
+                  className={({ isActive }) => (isActive ? "active" : "")}
+                >
+                  <Icon size={22} />
+                  <span>{item.label}</span>
+                </NavLink>
               </li>
             );
           })}
