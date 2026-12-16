@@ -5,12 +5,12 @@ import {
   CalendarDays,
   List,
   ArrowRight,
-  Ellipsis,
-  Circle,
   ClipboardCheck,
 } from "lucide-react";
 import "./dashboard.css";
 import type { Task } from "../types/task";
+
+import TaskCard from "../components/TaskCard";
 
 export default function Dashboard({ tasks }: { tasks: Task[] }) {
   const completed = tasks.filter((task) => task.status === "Completed").length;
@@ -62,28 +62,7 @@ export default function Dashboard({ tasks }: { tasks: Task[] }) {
           </div>
           <ul className="task-list">
             {tasks.map((task) => (
-              <li key={task.id} className="task-row">
-                {task.status === "Completed" ? (
-                  <CircleCheck size={22} />
-                ) : (
-                  <Circle size={22} />
-                )}
-                <div className="task-info">
-                  <h4>{task.title}</h4>
-                  <span>
-                    <CalendarDays size={14} />
-                    {task.date}
-                  </span>
-                </div>
-                <span
-                  className={`badge ${task.status.toLowerCase().replace(" ", "-")}`}
-                >
-                  {task.status}
-                </span>
-                <button>
-                  <Ellipsis size={18} />
-                </button>
-              </li>
+              <TaskCard key={task.id} task={task} />
             ))}
           </ul>
         </div>

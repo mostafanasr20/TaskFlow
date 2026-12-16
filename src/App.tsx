@@ -17,7 +17,7 @@ function App() {
      <Navbar/>
      <Routes>
       <Route path="/" element={<Dashboard tasks={tasks}/>}/>
-      <Route path="/tasks" element={<Tasks/>}/>
+      <Route path="/tasks" element={<Tasks tasks={tasks}/>}/>
       <Route path="*" element={<NotFound/>}/>
      </Routes>
      
